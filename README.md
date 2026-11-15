@@ -6,7 +6,7 @@ A four-page personal portfolio for my Ivy Tech web development project, based on
 
 - `index.html`: introduction and project overview
 - `about.html`: education, interests, and future goals
-- `projects.html`: Bridle, Quad Campus, and HaloPort, with expandable details
+- `projects.html`: Bridle, Quad Campus, HaloPort, and NCM(zero), with expandable details
 - `contact.html`: my public GitHub profile
 
 Shared styles are in `styles.css`; `script.js` provides the mobile navigation toggle. No packages or build step are required.
