@@ -1,24 +1,24 @@
 # Kaleb Whybrew — Personal Portfolio
 
-A four-page personal portfolio for my Ivy Tech web development project, based on my prior portfolio wireframe.
+A five-page personal portfolio for the Ivy Tech web development project, adapted from the earlier wireframe.
 
 ## Pages
+- `index.html`: Home introduction and project overview
+- `about.html`: About, education, goals, external learning resources
+- `projects.html`: Four technology projects and three explanatory SVG content images
+- `skills.html`: Skills and learning, including an accessible HTML data table
+- `contact.html`: GitHub profile and a functioning client-side form for composing/copying a message
 
-- `index.html`: introduction and project overview
-- `about.html`: education, interests, and future goals
-- `projects.html`: Bridle, NCM(zero), Quad Campus, and HaloPort, with expandable details
-- `contact.html`: my public GitHub profile
+## Web development and accessibility
+- HTML/CSS/JavaScript in GitHub source control, static deployment through GitHub Pages.
+- Responsive layout, skip links, semantic landmarks, one H1 per page, visible keyboard focus, readable font sizes, consistent navigation and aria-current indicators.
+- Three content SVG diagrams with descriptive HTML alt text, plus a decorative favicon and artwork hidden from screen readers.
+- Native details disclosures, a captioned data table with row and column headers, and a form with labeled fields, validation, and JavaScript processing.
+- The form deliberately does not send or store personal information. It prepares and copies a message locally; users may connect via the linked GitHub profile.
+- External resources include GitHub, Ivy Tech, and MDN Web Docs.
 
-Shared styles are in `styles.css`; `script.js` provides the mobile navigation toggle. No packages or build step are required.
+## GitHub Pages
+Set Settings → Pages → Deploy from a branch → main / (root). No build step required.
 
-## Accessibility
-
-English page language, unique page titles, semantic landmarks, one H1 per page, logical heading levels, skip navigation, visible keyboard focus, current-page indicators, native keyboard-accessible project disclosures, and responsive layouts. Decorative artwork is hidden from assistive technology. Navigation remains available if JavaScript is disabled. The site does not include an unconnected contact form or placeholder email address.
-
-## Publishing with GitHub Pages
-
-In repository Settings → Pages, select **Deploy from a branch**, then **main** and **/ (root)**, and save. The `.nojekyll` file allows direct static-file publishing.
-
-## Coursework checks
-
-Open all four pages, try the navigation with Tab and Enter, open project details, and check the layout at narrow and wide screen sizes. Course-only zyBook exercises must be completed in the student's course account.
+## Notes
+Project descriptions distinguish proposed features from completed software. The form is a client-side course demonstration, not a messaging service.

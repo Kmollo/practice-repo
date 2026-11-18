@@ -11,8 +11,24 @@
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to main content</a>
-  <header class="site-header"><div class="header-inner"><a class="brand" href="index.html">Kaleb Whybrew<span aria-hidden="true">.</span></a><button class="menu-button" type="button" aria-expanded="false" aria-controls="main-nav" hidden>Menu <span aria-hidden="true">+</span></button><nav id="main-nav" aria-label="Main navigation"><a href="index.html">Home</a><a href="about.html">About</a><a href="projects.html">Projects</a><a href="contact.html" aria-current="page">Contact</a></nav></div></header>
-  <main id="main" tabindex="-1"><section class="page-heading"><p class="eyebrow">Keep in touch</p><h1>Let’s connect.</h1><p class="intro">Interested in software, infrastructure, or building something useful? You can find my public work on GitHub.</p></section><section class="contact-panel" aria-labelledby="github-title"><div><p class="eyebrow">Code &amp; projects</p><h2 id="github-title">Find me on GitHub.</h2><p>Explore my repositories and follow what I’m working on.</p></div><a class="button" href="https://github.com/Kmollo">github.com/Kmollo <span aria-hidden="true">→</span></a></section><section class="section contact-bottom"><h2>Start with a project.</h2><p>Read about Bridle, NCM(zero), Quad Campus, and HaloPort to learn more about my interests.</p><a class="text-link" href="projects.html">View my projects <span aria-hidden="true">→</span></a></section></main>
+  <header class="site-header"><div class="header-inner"><a class="brand" href="index.html">Kaleb Whybrew<span aria-hidden="true">.</span></a><button class="menu-button" type="button" aria-expanded="false" aria-controls="main-nav" hidden>Menu <span aria-hidden="true">+</span></button><nav id="main-nav" aria-label="Main navigation"><a href="index.html">Home</a><a href="about.html">About</a><a href="projects.html">Projects</a><a href="skills.html">Skills</a><a href="contact.html" aria-current="page">Contact</a></nav></div></header>
+  <main id="main" tabindex="-1"><section class="page-heading"><p class="eyebrow">Keep in touch</p><h1>Contact and project inquiries.</h1><p class="intro">Interested in software, infrastructure, or building something useful? You can find my public work on GitHub.</p></section><section class="contact-panel" aria-labelledby="github-title"><div><p class="eyebrow">Code &amp; projects</p><h2 id="github-title">Find me on GitHub.</h2><p>Explore my repositories and follow what I’m working on.</p></div><a class="button" href="https://github.com/Kmollo">github.com/Kmollo <span aria-hidden="true">→</span></a></section><section class="section" aria-labelledby="draft-heading">
+  <p class="eyebrow">Interactive example</p>
+  <h2 id="draft-heading">Prepare a contact message.</h2>
+  <p>This form checks your entries and prepares a message you can copy. It does not send, save, or transmit information.</p>
+  <form id="contact-draft-form" class="contact-form">
+    <div class="form-field"><label for="visitor-name">Your name</label><input id="visitor-name" name="name" autocomplete="name" required maxlength="80" placeholder="Your name"></div>
+    <div class="form-field"><label for="visitor-email">Your email</label><input id="visitor-email" name="email" type="email" autocomplete="email" required maxlength="120" placeholder="name@example.com"></div>
+    <div class="form-field"><label for="visitor-message">Message</label><textarea id="visitor-message" name="message" rows="5" required minlength="10" maxlength="1200" placeholder="Write at least 10 characters."></textarea></div>
+    <button class="button" type="submit">Create message draft</button>
+    <p class="form-feedback" id="form-feedback" role="status" aria-live="polite"></p>
+  </form>
+  <div id="draft-result" class="draft-result" hidden>
+    <h3>Prepared message</h3>
+    <pre id="draft-output" class="draft-output"></pre>
+    <button class="button" id="copy-draft" type="button">Copy prepared message</button>
+  </div>
+</section><section class="section contact-bottom"><h2>Start with a project.</h2><p>Read about Bridle, NCM(zero), Quad Campus, and HaloPort to learn more about my interests.</p><a class="text-link" href="projects.html">View my projects <span aria-hidden="true">→</span></a></section></main>
   <footer class="site-footer"><div><a class="brand" href="index.html">Kaleb Whybrew<span aria-hidden="true">.</span></a><p>Learning. Building. Moving forward.</p></div><p>© 2026 Kaleb Whybrew<br><a href="https://github.com/Kmollo">GitHub profile <span aria-hidden="true">→</span></a></p></footer>
 </body>
 </html>
