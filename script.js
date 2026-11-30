@@ -47,4 +47,8 @@ if (contactForm) {
       feedback.textContent = 'Select and copy the prepared message above. Clipboard access is unavailable.';
     }
   });
+  // Enable only after the client-side submission handler is installed.
+  contactForm.querySelectorAll("input, textarea, button[type=submit]").forEach((control) => {
+    control.disabled = false;
+  });
 }

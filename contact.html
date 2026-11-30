@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Find Kaleb Whybrew on GitHub and connect about technology and projects.">
-  <title>Contact | Kaleb Whybrew</title>
+  <meta name="description" content="Find Kaleb Whybrew’s GitHub profile and prepare a message draft about software, infrastructure, or projects. The draft form does not send messages.">
+  <title>Contact &amp; Project Inquiries | Kaleb Whybrew</title>
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css">
   <script src="script.js" defer></script>
@@ -16,11 +16,12 @@
   <p class="eyebrow">Interactive example</p>
   <h2 id="draft-heading">Prepare a contact message.</h2>
   <p>This form checks your entries and prepares a message you can copy. It does not send, save, or transmit information.</p>
+  <noscript><p>The message draft tool needs JavaScript. You can still explore my work using the GitHub link above.</p></noscript>
   <form id="contact-draft-form" class="contact-form">
-    <div class="form-field"><label for="visitor-name">Your name</label><input id="visitor-name" name="name" autocomplete="name" required maxlength="80" placeholder="Your name"></div>
-    <div class="form-field"><label for="visitor-email">Your email</label><input id="visitor-email" name="email" type="email" autocomplete="email" required maxlength="120" placeholder="name@example.com"></div>
-    <div class="form-field"><label for="visitor-message">Message</label><textarea id="visitor-message" name="message" rows="5" required minlength="10" maxlength="1200" placeholder="Write at least 10 characters."></textarea></div>
-    <button class="button" type="submit">Create message draft</button>
+    <div class="form-field"><label for="visitor-name">Your name</label><input disabled id="visitor-name" name="name" autocomplete="name" required maxlength="80" placeholder="Your name"></div>
+    <div class="form-field"><label for="visitor-email">Your email</label><input disabled id="visitor-email" name="email" type="email" autocomplete="email" required maxlength="120" placeholder="name@example.com"></div>
+    <div class="form-field"><label for="visitor-message">Message</label><textarea disabled id="visitor-message" name="message" rows="5" required minlength="10" maxlength="1200" placeholder="Write at least 10 characters."></textarea></div>
+    <button class="button" type="submit" disabled>Create message draft</button>
     <p class="form-feedback" id="form-feedback" role="status" aria-live="polite"></p>
   </form>
   <div id="draft-result" class="draft-result" hidden>
