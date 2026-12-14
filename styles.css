@@ -10,3 +10,30 @@
 .table-scroll{max-width:100%;overflow-x:auto}.skills-table{border-collapse:collapse;width:100%;min-width:560px;text-align:left}.skills-table caption{font-size:1rem;text-align:left;color:var(--muted);padding:10px 0}.skills-table th,.skills-table td{padding:16px;border:1px solid var(--line);vertical-align:top}.skills-table thead th{background:var(--surface)}.skills-table tbody th{font-weight:700}
 .contact-form{max-width:700px;display:grid;gap:20px}.form-field{display:grid;gap:8px}.form-field label{font-weight:700}.form-field input,.form-field textarea{font:inherit;color:var(--ink);background:white;border:1px solid #626a60;padding:14px;width:100%;min-height:48px;border-radius:0}.form-field input:focus-visible,.form-field textarea:focus-visible{outline:3px solid #38611e;outline-offset:3px}.contact-form .button{justify-self:start;cursor:pointer}.form-feedback{min-height:1.6em;color:var(--muted)}.draft-result{background:var(--surface);padding:26px;max-width:700px;margin-top:18px}.draft-output{font:inherit;white-space:pre-wrap;overflow-wrap:anywhere;border:1px solid var(--line);background:white;padding:15px;max-width:100%}.draft-result .button{cursor:pointer}
 [hidden]{display:none!important}
+
+/* Keep text links recognizable without relying on color alone. */
+:root { --navy: #123867; }
+a:not(.button):not(.skip-link), summary { color: var(--navy); }
+a:not(.brand):not(.button):not(.skip-link), summary {
+  text-decoration-line: underline;
+  text-underline-offset: .22em;
+  text-decoration-thickness: .08em;
+}
+.site-header nav a[aria-current],
+a:not(.brand):not(.button):not(.skip-link):is(:hover, :focus-visible),
+summary:is(:hover, :focus-visible) {
+  text-decoration-thickness: .17em;
+  text-decoration-color: #486a21;
+}
+.site-header nav a[aria-current] { font-weight: 700; }
+.button { background: var(--navy); border-color: var(--navy); }
+.button:hover { background: #092442; }
+.project-jumps { display: flex; flex-wrap: wrap; gap: .25rem 1.5rem; }
+.project-jumps a { display: inline-flex; align-items: center; min-height: 48px; font-weight: 600; }
+.project-row:target .tag { background: var(--accent); color: var(--ink); border-color: #829951; }
+.study { padding: clamp(1rem, 3vw, 1.6rem); background: var(--surface); border-top: 4px solid var(--navy); }
+.study h3 { margin-bottom: .8rem; }
+.study-results { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr)); margin: 0; }
+.study-results div { padding: 1rem; background: var(--paper); }
+.study-results dt { font-weight: 700; color: var(--navy); }
+.study-results dd { margin: .5rem 0 0; font-size: 1rem; }
