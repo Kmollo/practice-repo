@@ -5,13 +5,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Find Kaleb Whybrew’s GitHub profile and prepare a message draft about software, infrastructure, or projects. The draft form does not send messages.">
   <title>Contact &amp; Project Inquiries | Kaleb Whybrew</title>
+  <link rel="canonical" href="https://kmollo.github.io/practice-repo/contact.html">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css">
   <script src="script.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to main content</a>
-  <header class="site-header"><div class="header-inner"><a class="brand" href="index.html">Kaleb Whybrew<span aria-hidden="true">.</span></a><button class="menu-button" type="button" aria-expanded="false" aria-controls="main-nav" hidden>Menu <span aria-hidden="true">+</span></button><nav id="main-nav" aria-label="Main navigation"><a href="index.html">Home</a><a href="about.html">About</a><a href="projects.html">Projects</a><a href="skills.html">Skills</a><a href="contact.html" aria-current="page">Contact</a></nav></div></header>
+  <header class="site-header"><div class="header-inner"><a class="brand" href="index.html" aria-label="Kaleb Whybrew home"><img src="favicon.svg" alt="KW monogram" width="40" height="40">Kaleb Whybrew<span aria-hidden="true">.</span></a><button class="menu-button" type="button" aria-expanded="false" aria-controls="main-nav" hidden>Menu <span aria-hidden="true">+</span></button><nav id="main-nav" aria-label="Main navigation"><a href="index.html">Home</a><a href="about.html">About</a><a href="projects.html">Projects</a><a href="skills.html">Skills</a><a href="contact.html" aria-current="page">Contact</a></nav></div></header>
   <main id="main" tabindex="-1"><section class="page-heading"><p class="eyebrow">Keep in touch</p><h1>Contact and project inquiries.</h1><p class="intro">Interested in software, infrastructure, or building something useful? You can find my public work on GitHub.</p></section><section class="contact-panel" aria-labelledby="github-title"><div><p class="eyebrow">Code &amp; projects</p><h2 id="github-title">Find me on GitHub.</h2><p>Explore my repositories and follow what I’m working on.</p></div><a class="button" href="https://github.com/Kmollo">github.com/Kmollo <span aria-hidden="true">→</span></a></section><section class="section" aria-labelledby="draft-heading">
   <p class="eyebrow">Interactive example</p>
   <h2 id="draft-heading">Prepare a contact message.</h2>
@@ -20,7 +21,7 @@
   <form id="contact-draft-form" class="contact-form">
     <div class="form-field"><label for="visitor-name">Your name</label><input disabled id="visitor-name" name="name" autocomplete="name" required maxlength="80" placeholder="Your name"></div>
     <div class="form-field"><label for="visitor-email">Your email</label><input disabled id="visitor-email" name="email" type="email" autocomplete="email" required maxlength="120" placeholder="name@example.com"></div>
-    <div class="form-field"><label for="visitor-message">Message</label><textarea disabled id="visitor-message" name="message" rows="5" required minlength="10" maxlength="1200" placeholder="Write at least 10 characters."></textarea></div>
+    <div class="form-field"><label for="visitor-message">Message</label><small id="message-hint">Enter 10 to 1,200 characters.</small><textarea aria-describedby="message-hint" disabled id="visitor-message" name="message" rows="5" required minlength="10" maxlength="1200" placeholder="Write at least 10 characters."></textarea></div>
     <button class="button" type="submit" disabled>Create message draft</button>
     <p class="form-feedback" id="form-feedback" role="status" aria-live="polite"></p>
   </form>

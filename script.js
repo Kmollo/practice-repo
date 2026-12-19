@@ -24,6 +24,12 @@ if (contactForm) {
   const result = document.querySelector('#draft-result');
   const output = document.querySelector('#draft-output');
   const copy = document.querySelector('#copy-draft');
+  // An edited form must never offer an outdated draft for copying.
+  contactForm.addEventListener('input', () => {
+    result.hidden = true;
+    output.textContent = '';
+    feedback.textContent = '';
+  });
   contactForm.addEventListener('submit', (event) => {
     event.preventDefault();
     if (!contactForm.reportValidity()) return;
